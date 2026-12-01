@@ -46,7 +46,8 @@ Software Engineer • Distributed Systems • Full-Stack & AI Solutions
 🚀 **Backend & Full-Stack Engineer** with deep hands-on expertise in **Distributed Systems, Event Streaming, and AI Integration**.  
 ⚙️ Focused on **clean architecture, reliability, strict data integrity, and high-throughput real-world performance**.  
 ☁️ Experienced across **Google Cloud Platform, containerized microservices, CI/CD automation, and modern web frameworks**.  
-🎯 Recently built flagships spanning **real-time emergency telemetry, fintech risk compliance, and digital health**.
+🎯 Recently built flagships spanning **real-time procurement fraud detection, emergency telemetry, fintech risk compliance, and digital health**.  
+🥇 **1st Place, Confluent Streamhouse AI Day – EMEA 2026** with [BidSentinel](https://github.com/fabrianivan/bidsentinel).
 
 </div>
 
@@ -95,6 +96,25 @@ Software Engineer • Distributed Systems • Full-Stack & AI Solutions
 ## 🚀 Featured Projects Showcase
 
 <table>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3 align="center">🥇 BidSentinel</h3>
+      <p align="center">
+        <a href="https://github.com/fabrianivan/bidsentinel">
+          <img src="https://img.shields.io/badge/Repository-fabrianivan%2Fbidsentinel-7c3aed?style=for-the-badge&logo=github&logoColor=white" />
+        </a>
+        <br/>
+        <img src="https://img.shields.io/badge/1st%20Place-Confluent%20Streamhouse%20AI%20Day%20EMEA%202026-FFB000?style=flat-square&logo=confluent&logoColor=white" />
+      </p>
+      <p>
+        An AI watchdog that catches bid-rigging in government tenders <i>before</i> the contract is signed. Flink SQL checks every bid against six red-flag rules the moment a tender closes, a Confluent <b>Streaming Agent</b> investigates each flagged tender and decides PROCEED, CLARIFY or FREEZE_AWARD with cited evidence, and each vendor's live risk is served from a <b>Streamhouse Lightning Table</b>. Runs on real public 2026 SIRUP procurement plans. <b>Won 1st Place in the 2-hour hackathon at Confluent Streamhouse AI Day – EMEA (December 2026).</b>
+      </p>
+      <p>
+        <code>Confluent Cloud</code> • <code>Flink SQL</code> • <code>Streaming Agents</code> • <code>Lightning Tables</code> • <code>MCP</code> • <code>Python</code> • <code>Terraform</code>
+      </p>
+    </td>
+  </tr>
+
   <tr>
     <td width="50%" valign="top">
       <h3 align="center">🛡️ Nexora</h3>
@@ -191,13 +211,14 @@ Software Engineer • Distributed Systems • Full-Stack & AI Solutions
 ## 🏆 Honors & Awards
 
 <p align="center">
+  <img src="https://img.shields.io/badge/Confluent%20Streamhouse%20AI%20Day%20EMEA%202026-1st%20Place%20%7C%20BidSentinel-FFB000?style=for-the-badge&logo=confluent&logoColor=white" />
   <img src="https://img.shields.io/badge/Confluent%20AI%20Day%202026-3rd%20Prize%20%7C%20Most%20Creative%20AI%20App-0070F3?style=for-the-badge&logo=confluent&logoColor=white" />
   <img src="https://img.shields.io/badge/BRImo%20Awards-Delivery%20Excellence%202022-ff4d4d?style=for-the-badge&logo=award&logoColor=white" />
   <img src="https://img.shields.io/badge/Google%20Cloud-AI%20Builder%20Cup%202026%20Contender-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" />
 </p>
 
 <p align="center">
-  Awarded <b>3rd Prize (The Most Creative AI App)</b> at <b>Confluent AI Day Indonesia 2026</b> for real-time Kafka/Flink stream processing and Gemini AI integration, recognized for delivery excellence across core <b>BRImo</b> banking initiatives, and active participant in <b>Google Cloud AI Builder Cup 2026</b>.
+  Won <b>1st Place</b> in the 2-hour hackathon at <b>Confluent Streamhouse AI Day – EMEA 2026</b> with <b>BidSentinel</b>, a streaming AI agent that catches bid-rigging in government tenders. Awarded <b>3rd Prize (The Most Creative AI App)</b> at <b>Confluent AI Day Indonesia 2026</b> for real-time Kafka/Flink stream processing and Gemini AI integration, recognized for delivery excellence across core <b>BRImo</b> banking initiatives, and active participant in <b>Google Cloud AI Builder Cup 2026</b>.
 </p>
 
 ---
