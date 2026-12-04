@@ -110,7 +110,7 @@ Software Engineer • Distributed Systems • Full-Stack & AI Solutions
         An AI watchdog that catches bid-rigging in government tenders <i>before</i> the contract is signed. Flink SQL checks every bid against six red-flag rules the moment a tender closes, a Confluent <b>Streaming Agent</b> investigates each flagged tender and decides PROCEED, CLARIFY or FREEZE_AWARD with cited evidence, and each vendor's live risk is served from a <b>Streamhouse Lightning Table</b>. Runs on real public 2026 SIRUP procurement plans. <b>Won 1st Place in the 2-hour hackathon at Confluent Streamhouse AI Day – EMEA (December 2026).</b>
       </p>
       <p>
-        <code>Confluent Cloud</code> • <code>Flink SQL</code> • <code>Streaming Agents</code> • <code>Lightning Tables</code> • <code>MCP</code> • <code>Python</code> • <code>Terraform</code>
+        <code>TypeScript</code> • <code>Apache Flink</code> • <code>Confluent Cloud</code> • <code>Event Streaming</code> • <code>Gemini AI</code>
       </p>
     </td>
   </tr>
