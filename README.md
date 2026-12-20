@@ -46,11 +46,18 @@
   <img src="https://skillicons.dev/icons?i=tailwind" width="48" height="48" alt="Tailwind CSS" title="Tailwind CSS" />
 </p>
 
-<h4 align="center">☁️ Cloud & AI</h4>
+<h4 align="center">☁️ Cloud</h4>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=aws" width="48" height="48" alt="AWS" title="AWS" />
   <img src="https://skillicons.dev/icons?i=gcp" width="48" height="48" alt="Google Cloud" title="Google Cloud" />
   <img src="https://skillicons.dev/icons?i=vercel" width="48" height="48" alt="Vercel" title="Vercel" />
+</p>
+
+<h4 align="center">🤖 AI tools</h4>
+<p align="center">
+  <img src="./profile/icons/claude.svg" width="48" height="48" alt="Claude" title="Claude" />
+  <img src="./profile/icons/codex.svg" width="48" height="48" alt="OpenAI Codex" title="OpenAI Codex" />
+  <img src="./profile/icons/antigravity.svg" width="48" height="48" alt="Google Antigravity" title="Google Antigravity" />
   <img src="./profile/icons/gemini.svg" width="48" height="48" alt="Google Gemini" title="Google Gemini" />
 </p>
 
