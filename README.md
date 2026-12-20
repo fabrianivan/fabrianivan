@@ -58,7 +58,7 @@
   <img src="./profile/icons/claude.svg" width="48" height="48" alt="Claude" title="Claude" />
   <img src="./profile/icons/codex-logo.svg" width="48" height="48" alt="OpenAI Codex" title="OpenAI Codex" />
   <img src="./profile/icons/antigravity-logo.svg" width="48" height="48" alt="Google Antigravity" title="Google Antigravity" />
-  <img src="./profile/icons/gemini.svg" width="48" height="48" alt="Google Gemini" title="Google Gemini" />
+  <img src="./profile/icons/gemini-logo.svg" width="48" height="48" alt="Google Gemini" title="Google Gemini" />
 </p>
 
 <h4 align="center">🌊 Event streaming & messaging</h4>
