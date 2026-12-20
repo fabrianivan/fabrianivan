@@ -56,8 +56,8 @@
 <h4 align="center">🤖 AI tools</h4>
 <p align="center">
   <img src="./profile/icons/claude.svg" width="48" height="48" alt="Claude" title="Claude" />
-  <img src="./profile/icons/codex.svg?v=2" width="48" height="48" alt="OpenAI Codex" title="OpenAI Codex" />
-  <img src="./profile/icons/antigravity.svg?v=2" width="48" height="48" alt="Google Antigravity" title="Google Antigravity" />
+  <img src="./profile/icons/codex-logo.svg" width="48" height="48" alt="OpenAI Codex" title="OpenAI Codex" />
+  <img src="./profile/icons/antigravity-logo.svg" width="48" height="48" alt="Google Antigravity" title="Google Antigravity" />
   <img src="./profile/icons/gemini.svg" width="48" height="48" alt="Google Gemini" title="Google Gemini" />
 </p>
 
