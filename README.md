@@ -34,7 +34,7 @@
   <img src="https://skillicons.dev/icons?i=rust" width="48" height="48" alt="Rust" title="Rust" />
 </p>
 
-<h4 align="center">⚙️ Backend, frameworks & cloud</h4>
+<h4 align="center">⚙️ Backend & frameworks</h4>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=nodejs" width="48" height="48" alt="Node.js" title="Node.js" />
   <img src="https://skillicons.dev/icons?i=nextjs" width="48" height="48" alt="Next.js" title="Next.js" />
@@ -44,6 +44,10 @@
   <img src="https://skillicons.dev/icons?i=spring" width="48" height="48" alt="Spring Boot" title="Spring Boot" />
   <img src="./profile/icons/fastify.svg" width="48" height="48" alt="Fastify" title="Fastify" />
   <img src="https://skillicons.dev/icons?i=tailwind" width="48" height="48" alt="Tailwind CSS" title="Tailwind CSS" />
+</p>
+
+<h4 align="center">☁️ Cloud & AI</h4>
+<p align="center">
   <img src="https://skillicons.dev/icons?i=gcp" width="48" height="48" alt="Google Cloud" title="Google Cloud" />
   <img src="https://skillicons.dev/icons?i=vercel" width="48" height="48" alt="Vercel" title="Vercel" />
   <img src="./profile/icons/gemini.svg" width="48" height="48" alt="Google Gemini" title="Google Gemini" />
