@@ -11,30 +11,12 @@ Software Engineer • Distributed Systems • Full-Stack & AI Solutions
 </p>
 
 <p align="center">
+  <a href="https://www.fabrianivan.id"><img src="https://img.shields.io/badge/Website-7c3aed?style=flat-square&logo=googlechrome&logoColor=white" alt="Website" /></a>
+  <a href="mailto:fabrian.ivan@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/fabrianivan/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://developers.google.com/profile/u/fabrianivan"><img src="https://img.shields.io/badge/Google%20Developer-4285F4?style=flat-square&logo=google&logoColor=white" alt="Google Developer profile" /></a>
+  <a href="https://fabrianivan.medium.com/"><img src="https://img.shields.io/badge/Medium-000000?style=flat-square&logo=medium&logoColor=white" alt="Medium" /></a>
   <img src="https://komarev.com/ghpvc/?username=fabrianivan&label=Profile%20Views&color=7c3aed&style=flat-square" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/fabrianivan?label=Followers&style=flat-square&color=7c3aed" alt="GitHub Followers" />
-  <a href="https://streak-stats.demolab.com/?user=fabrianivan&theme=tokyonight">
-    <img src="https://img.shields.io/badge/Streak%20Stats-Tracking-7aa2f7?style=flat-square&logo=github&logoColor=white" alt="Streak Stats Badge" />
-  </a>
-  <img src="https://img.shields.io/badge/Status-Building%20%26%20Shipping-success?style=flat-square&color=22c55e" alt="Status" />
-</p>
-
-<p align="center">
-  <a href="https://www.fabrianivan.id">
-    <img src="https://img.shields.io/badge/Website-fabrianivan.id-7c3aed?style=for-the-badge&logo=googlechrome&logoColor=white" />
-  </a>
-  <a href="mailto:fabrian.ivan@gmail.com">
-    <img src="https://img.shields.io/badge/Email-fabrian.ivan@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/fabrianivan/">
-    <img src="https://img.shields.io/badge/LinkedIn-Fabrian%20Ivan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://developers.google.com/profile/u/fabrianivan">
-    <img src="https://img.shields.io/badge/Google%20Developer-Profile-4285F4?style=for-the-badge&logo=google&logoColor=white" />
-  </a>
-  <a href="https://fabrianivan.medium.com/">
-    <img src="https://img.shields.io/badge/Medium-Writing-000000?style=for-the-badge&logo=medium&logoColor=white" />
-  </a>
 </p>
 
 ---
@@ -101,7 +83,7 @@ Software Engineer • Distributed Systems • Full-Stack & AI Solutions
       <h3 align="center">🥇 BidSentinel</h3>
       <p align="center">
         <a href="https://github.com/fabrianivan/bidsentinel">
-          <img src="https://img.shields.io/badge/Repository-fabrianivan%2Fbidsentinel-7c3aed?style=for-the-badge&logo=github&logoColor=white" />
+          <img src="https://img.shields.io/badge/Repository-fabrianivan%2Fbidsentinel-7c3aed?style=flat-square&logo=github&logoColor=white" />
         </a>
         <br/>
         <img src="https://img.shields.io/badge/1st%20Place-Confluent%20Streamhouse%20AI%20Day%20EMEA%202026-FFB000?style=flat-square&logo=confluent&logoColor=white" />
@@ -120,7 +102,7 @@ Software Engineer • Distributed Systems • Full-Stack & AI Solutions
       <h3 align="center">🛡️ Nexora</h3>
       <p align="center">
         <a href="https://github.com/fabrianivan/nexora">
-          <img src="https://img.shields.io/badge/Repository-fabrianivan%2Fnexora-7c3aed?style=for-the-badge&logo=github&logoColor=white" />
+          <img src="https://img.shields.io/badge/Repository-fabrianivan%2Fnexora-7c3aed?style=flat-square&logo=github&logoColor=white" />
         </a>
         <br/>
         <a href="https://nexora-chi-cyan.vercel.app">
@@ -138,7 +120,7 @@ Software Engineer • Distributed Systems • Full-Stack & AI Solutions
       <h3 align="center">🌋 InaTEWS Sentinel</h3>
       <p align="center">
         <a href="https://github.com/fabrianivan/inatews-sentinel">
-          <img src="https://img.shields.io/badge/Repository-inatews--sentinel-7c3aed?style=for-the-badge&logo=github&logoColor=white" />
+          <img src="https://img.shields.io/badge/Repository-inatews--sentinel-7c3aed?style=flat-square&logo=github&logoColor=white" />
         </a>
         <br/>
         <a href="https://inatews-sentinel.vercel.app">
@@ -159,7 +141,7 @@ Software Engineer • Distributed Systems • Full-Stack & AI Solutions
       <h3 align="center">🤝 Side by Side</h3>
       <p align="center">
         <a href="https://github.com/fabrianivan/side-by-side">
-          <img src="https://img.shields.io/badge/Repository-side--by--side-7c3aed?style=for-the-badge&logo=github&logoColor=white" />
+          <img src="https://img.shields.io/badge/Repository-side--by--side-7c3aed?style=flat-square&logo=github&logoColor=white" />
         </a>
       </p>
       <p>
@@ -173,7 +155,7 @@ Software Engineer • Distributed Systems • Full-Stack & AI Solutions
       <h3 align="center">💡 DevElevate AI</h3>
       <p align="center">
         <a href="https://github.com/fabrianivan/DevElevate">
-          <img src="https://img.shields.io/badge/Repository-DevElevate-7c3aed?style=for-the-badge&logo=github&logoColor=white" />
+          <img src="https://img.shields.io/badge/Repository-DevElevate-7c3aed?style=flat-square&logo=github&logoColor=white" />
         </a>
       </p>
       <p>
@@ -243,16 +225,6 @@ Software Engineer • Distributed Systems • Full-Stack & AI Solutions
  Scalability ─── Reliability ─── Maintainability ─── Performance
 ```
 
-<img src="https://img.shields.io/badge/Scalable-7c3aed?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Reliable-22c55e?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Maintainable-f97316?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Production%20Hardened-ef4444?style=for-the-badge" />
-
-<br/><br/>
-
-### Let's connect and build something extraordinary! 🚀
-[![Website](https://img.shields.io/badge/Portfolio-fabrianivan.id-7c3aed?style=flat-square&logo=googlechrome&logoColor=white)](https://www.fabrianivan.id)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-fabrianivan-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fabrianivan/)
-[![Email](https://img.shields.io/badge/Email-fabrian.ivan%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:fabrian.ivan@gmail.com)
+**Let's connect and build something extraordinary! 🚀**
 
 </div>
