@@ -1,13 +1,8 @@
-<h1 align="center">Hi there, I'm Fabrian Ivan Prasetya 👋</h1>
-
-<h3 align="center">
-Software Engineer • Distributed Systems • Full-Stack & AI Solutions
-</h3>
+<h1 align="center">Hi, I'm Fabrian Ivan Prasetya 👋</h1>
 
 <p align="center">
-  <strong>
-    Building resilient backend architectures, production-grade AI applications, and enterprise systems that scale.
-  </strong>
+  Backend engineer in Jakarta · Go, Node.js, TypeScript & Python<br/>
+  Distributed systems, event streaming with Kafka & Flink, and AI agents
 </p>
 
 <p align="center">
@@ -19,193 +14,77 @@ Software Engineer • Distributed Systems • Full-Stack & AI Solutions
   <img src="https://komarev.com/ghpvc/?username=fabrianivan&label=Profile%20Views&color=7c3aed&style=flat-square" alt="Profile Views" />
 </p>
 
----
+## About me
 
-## 👨‍💻 About Me
+- 🏛️ Building backend systems at **GovTech Procurement**.
+- 🥇 Won **1st place at Confluent Streamhouse AI Day – EMEA 2026** with [BidSentinel](https://github.com/fabrianivan/bidsentinel), a streaming AI watchdog for bid-rigging.
+- 🏦 Previously shipped high-traffic systems for **BRImo**, **BRImerchant**, **Vision+** and **Smartfren**, and worked at **Accenture**.
+- ⚙️ I care about clean architecture, data integrity, reliability and performance under real load.
+- ✍️ I write about engineering on [Medium](https://fabrianivan.medium.com/).
 
-<div align="center">
+## Tech stack
 
-🚀 **Backend & Full-Stack Engineer** with deep hands-on expertise in **Distributed Systems, Event Streaming, and AI Integration**.  
-⚙️ Focused on **clean architecture, reliability, strict data integrity, and high-throughput real-world performance**.  
-☁️ Experienced across **Google Cloud Platform, containerized microservices, CI/CD automation, and modern web frameworks**.  
-🎯 Recently built flagships spanning **real-time procurement fraud detection, emergency telemetry, fintech risk compliance, and digital health**.  
-🥇 **1st Place, Confluent Streamhouse AI Day – EMEA 2026** with [BidSentinel](https://github.com/fabrianivan/bidsentinel).
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=go,ts,py,js,nodejs,nextjs,react,express,gcp,kafka,postgres,mysql,redis,prisma,docker,kubernetes,terraform,githubactions,vitest,tailwind&perline=10" alt="Go, TypeScript, Python, JavaScript, Node.js, Next.js, React, Express, Google Cloud, Kafka, PostgreSQL, MySQL, Redis, Prisma, Docker, Kubernetes, Terraform, GitHub Actions, Vitest, Tailwind CSS" />
+</p>
 
-</div>
+<p align="center"><sub>Also: Apache Flink, Confluent Cloud, Gemini AI, Fastify, SQLite, Playwright</sub></p>
 
----
-
-## 🧰 Tech Stack & Tools
-
-<div align="center">
-
-### 💻 Languages & Core
-[![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)](https://go.dev)
-[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org)
-[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](https://developer.mozilla.org)
-[![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)](#)
-[![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://python.org)
-
-### ⚙️ Backend, Frameworks & Cloud
-[![Next.js 15](https://img.shields.io/badge/Next.js%2015-000000?style=flat-square&logo=nextdotjs&logoColor=white)](https://nextjs.org)
-[![React 19](https://img.shields.io/badge/React%2019-61DAFB?style=flat-square&logo=react&logoColor=black)](https://react.dev)
-[![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)](https://nodejs.org)
-[![Fastify](https://img.shields.io/badge/Fastify-000000?style=flat-square&logo=fastify&logoColor=white)](https://fastify.dev)
-[![Express](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)](https://expressjs.com)
-[![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)](https://cloud.google.com)
-[![Gemini AI](https://img.shields.io/badge/Google%20Gemini%20AI-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)](https://ai.google.dev)
-[![Confluent Kafka](https://img.shields.io/badge/Confluent%20Cloud-0070F3?style=flat-square&logo=confluent&logoColor=white)](https://confluent.io)
-
-### 🗄️ Databases, ORM & Caching
-[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)](https://www.postgresql.org)
-[![MySQL](https://img.shields.io/badge/MySQL-005C84?style=flat-square&logo=mysql&logoColor=white)](https://www.mysql.com)
-[![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)](https://redis.io)
-[![Prisma ORM](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)](https://www.prisma.io)
-[![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)](https://sqlite.org)
-
-### 🛠️ DevOps, Testing & Tooling
-[![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)](https://www.docker.com)
-[![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)](https://kubernetes.io)
-[![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)](https://github.com/features/actions)
-[![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white)](https://vitest.dev)
-[![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)](https://playwright.dev)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS%20v4-38B2AC?style=flat-square&logo=tailwindcss&logoColor=white)](https://tailwindcss.com)
-
-</div>
-
----
-
-## 🚀 Featured Projects Showcase
+## Featured projects
 
 <table>
   <tr>
     <td colspan="2" valign="top">
-      <h3 align="center">🥇 BidSentinel</h3>
-      <p align="center">
-        <a href="https://github.com/fabrianivan/bidsentinel">
-          <img src="https://img.shields.io/badge/Repository-fabrianivan%2Fbidsentinel-7c3aed?style=flat-square&logo=github&logoColor=white" />
-        </a>
-        <br/>
-        <img src="https://img.shields.io/badge/1st%20Place-Confluent%20Streamhouse%20AI%20Day%20EMEA%202026-FFB000?style=flat-square&logo=confluent&logoColor=white" />
-      </p>
-      <p>
-        An AI watchdog that catches bid-rigging in government tenders <i>before</i> the contract is signed. Flink SQL checks every bid against six red-flag rules the moment a tender closes, a Confluent <b>Streaming Agent</b> investigates each flagged tender and decides PROCEED, CLARIFY or FREEZE_AWARD with cited evidence, and each vendor's live risk is served from a <b>Streamhouse Lightning Table</b>. Runs on real public 2026 SIRUP procurement plans. <b>Won 1st Place in the 2-hour hackathon at Confluent Streamhouse AI Day – EMEA (December 2026).</b>
-      </p>
-      <p>
-        <code>Python</code> • <code>Apache Flink</code> • <code>Apache Kafka</code> • <code>Confluent Streaming Agents</code> • <code>MCP</code> • <code>Terraform</code>
-      </p>
+      <h3>🥇 <a href="https://github.com/fabrianivan/bidsentinel">BidSentinel</a></h3>
+      <p><b>1st place, Confluent Streamhouse AI Day – EMEA 2026.</b> Catches bid-rigging in government tenders before the contract is signed. Flink SQL checks every bid against six red-flag rules, a Confluent Streaming Agent investigates each flagged tender, and live vendor risk is served from a Lightning Table. Runs on real 2026 SIRUP procurement plans.</p>
+      <sub><code>Python</code> <code>Apache Flink</code> <code>Apache Kafka</code> <code>Confluent Streaming Agents</code> <code>MCP</code> <code>Terraform</code></sub>
     </td>
   </tr>
-
   <tr>
     <td width="50%" valign="top">
-      <h3 align="center">🛡️ Nexora</h3>
-      <p align="center">
-        <a href="https://github.com/fabrianivan/nexora">
-          <img src="https://img.shields.io/badge/Repository-fabrianivan%2Fnexora-7c3aed?style=flat-square&logo=github&logoColor=white" />
-        </a>
-        <br/>
-        <a href="https://nexora-chi-cyan.vercel.app">
-          <img src="https://img.shields.io/badge/Live%20Demo-nexora--chi--cyan.vercel.app-F59E0B?style=flat-square&logo=vercel&logoColor=white" />
-        </a>
-      </p>
-      <p>
-        Multi-country corporate tax compliance, document intelligence & fraud risk engine built for <b>Google Cloud AI Builder Cup 2026 (Track 1: BFSI)</b>. Features automated UBO ownership graph validation, deterministic tax rules, and Gemini AI copilot.
-      </p>
-      <p>
-        <code>Next.js 15</code> • <code>TypeScript</code> • <code>Gemini 2.5 Flash</code> • <code>MySQL</code> • <code>Vitest</code> • <code>Playwright</code>
-      </p>
+      <h3>🛡️ <a href="https://github.com/fabrianivan/nexora">Nexora</a></h3>
+      <p>Multi-country corporate tax compliance and fraud-risk engine for Google Cloud AI Builder Cup 2026 (BFSI track): UBO ownership graphs, deterministic tax rules and a Gemini copilot. <a href="https://nexora-chi-cyan.vercel.app">Live demo →</a></p>
+      <sub><code>Next.js</code> <code>TypeScript</code> <code>Gemini</code> <code>MySQL</code> <code>Playwright</code></sub>
     </td>
     <td width="50%" valign="top">
-      <h3 align="center">🌋 InaTEWS Sentinel</h3>
-      <p align="center">
-        <a href="https://github.com/fabrianivan/inatews-sentinel">
-          <img src="https://img.shields.io/badge/Repository-inatews--sentinel-7c3aed?style=flat-square&logo=github&logoColor=white" />
-        </a>
-        <br/>
-        <a href="https://inatews-sentinel.vercel.app">
-          <img src="https://img.shields.io/badge/Live%20Demo-inatews--sentinel.vercel.app-0070F3?style=flat-square&logo=vercel&logoColor=white" />
-        </a>
-      </p>
-      <p>
-        Real-time volcanic intelligence and tsunami emergency response platform processing real-time seismic feeds from BMKG InaTEWS. <b>Awarded 3rd Prize (The Most Creative AI App)</b> at Confluent AI Day Indonesia 2026.
-      </p>
-      <p>
-        <code>Confluent Cloud</code> • <code>Flink SQL</code> • <code>Google Gemini AI</code> • <code>TypeScript</code> • <code>Event Streaming</code>
-      </p>
+      <h3>🌋 <a href="https://github.com/fabrianivan/inatews-sentinel">InaTEWS Sentinel</a></h3>
+      <p><b>3rd prize, Most Creative AI App, Confluent AI Day Indonesia 2026.</b> Real-time volcano and tsunami response platform built on BMKG InaTEWS seismic feeds. <a href="https://inatews-sentinel.vercel.app">Live demo →</a></p>
+      <sub><code>Confluent Cloud</code> <code>Flink SQL</code> <code>Gemini</code> <code>TypeScript</code></sub>
     </td>
   </tr>
-
   <tr>
     <td width="50%" valign="top">
-      <h3 align="center">🤝 Side by Side</h3>
-      <p align="center">
-        <a href="https://github.com/fabrianivan/side-by-side">
-          <img src="https://img.shields.io/badge/Repository-side--by--side-7c3aed?style=flat-square&logo=github&logoColor=white" />
-        </a>
-      </p>
-      <p>
-        Privacy-first full-stack PWA built for male reproductive healthcare. Implements client-side <b>Web Crypto AES-GCM 256-bit</b> zero-knowledge encryption vault, discreet mode, WHO 6th Edition medical rules, and healthcare provider QR sharing.
-      </p>
-      <p>
-        <code>React</code> • <code>TypeScript</code> • <code>Fastify</code> • <code>Prisma / SQLite</code> • <code>Web Crypto</code> • <code>Tailwind CSS</code>
-      </p>
+      <h3>🤝 <a href="https://github.com/fabrianivan/side-by-side">Side by Side</a></h3>
+      <p>Privacy-first PWA for male reproductive health, with a zero-knowledge vault (AES-GCM 256 in the browser), discreet mode and QR sharing with healthcare providers.</p>
+      <sub><code>React</code> <code>TypeScript</code> <code>Fastify</code> <code>Prisma</code> <code>Web Crypto</code></sub>
     </td>
     <td width="50%" valign="top">
-      <h3 align="center">💡 DevElevate AI</h3>
-      <p align="center">
-        <a href="https://github.com/fabrianivan/DevElevate">
-          <img src="https://img.shields.io/badge/Repository-DevElevate-7c3aed?style=flat-square&logo=github&logoColor=white" />
-        </a>
-      </p>
-      <p>
-        Developer career acceleration engine built in Google Antigravity IDE. Evaluates developer GitHub repositories against live senior role job descriptions to produce gap analyses, readiness ratings, and automated career growth roadmaps.
-      </p>
-      <p>
-        <code>Gemini AI</code> • <code>JavaScript</code> • <code>Clean Backend Architecture</code> • <code>GitHub API</code>
-      </p>
+      <h3>💡 <a href="https://github.com/fabrianivan/DevElevate">DevElevate AI</a></h3>
+      <p>Compares a developer's GitHub repositories with live senior job descriptions and turns the gaps into a readiness rating and growth roadmap.</p>
+      <sub><code>JavaScript</code> <code>Gemini</code> <code>GitHub API</code></sub>
     </td>
   </tr>
 </table>
 
----
+## Experience
 
-## 🏢 Enterprise Experience
-
-<div align="center">
-
-| Organization / Platform | Domain & Highlights |
+| Where | What |
 |---|---|
-| **Accenture** | Global Technology Consulting, Enterprise Digital Transformation & Modernization |
-| **BRImo** | Flagship Indonesian Mobile Banking Platform — Millions of DAU, High-Concurrency Transactions |
-| **BRImerchant** | Merchant Digital Ecosystem, QRIS Payment Gateways & Settlement Pipelines |
-| **Vision+** | Scalable OTT Video Streaming Platform & Microservices Architecture |
-| **Smartfren OLA** | Enterprise Telecom Order Lifecycle Management & Ingestion Systems |
+| **GovTech Procurement** | Backend engineering for government procurement |
+| **BRImo** | Indonesia's flagship mobile banking app: millions of daily users, high-concurrency transactions |
+| **BRImerchant** | Merchant ecosystem, QRIS payments and settlement pipelines |
+| **Vision+** | OTT video streaming platform and microservices |
+| **Smartfren OLA** | Telecom order lifecycle management and ingestion |
+| **Accenture** | Technology consulting and enterprise modernization |
 
-<br/>
+## Awards
 
-*Proven track record architecting and maintaining production systems serving millions of end-users with 99.99% reliability standards.*
+- 🥇 **1st place**, Confluent Streamhouse AI Day – EMEA 2026, with BidSentinel
+- 🥉 **3rd prize, Most Creative AI App**, Confluent AI Day Indonesia 2026, with InaTEWS Sentinel
+- 🏅 **Delivery Excellence**, BRImo Awards 2022
+- ☁️ Participant, Google Cloud AI Builder Cup 2026, with Nexora
 
-</div>
-
----
-
-## 🏆 Honors & Awards
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Confluent%20Streamhouse%20AI%20Day%20EMEA%202026-1st%20Place%20%7C%20BidSentinel-FFB000?style=for-the-badge&logo=confluent&logoColor=white" />
-  <img src="https://img.shields.io/badge/Confluent%20AI%20Day%202026-3rd%20Prize%20%7C%20Most%20Creative%20AI%20App-0070F3?style=for-the-badge&logo=confluent&logoColor=white" />
-  <img src="https://img.shields.io/badge/BRImo%20Awards-Delivery%20Excellence%202022-ff4d4d?style=for-the-badge&logo=award&logoColor=white" />
-  <img src="https://img.shields.io/badge/Google%20Cloud-AI%20Builder%20Cup%202026%20Contender-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" />
-</p>
-
-<p align="center">
-  Won <b>1st Place</b> in the 2-hour hackathon at <b>Confluent Streamhouse AI Day – EMEA 2026</b> with <b>BidSentinel</b>, a streaming AI agent that catches bid-rigging in government tenders. Awarded <b>3rd Prize (The Most Creative AI App)</b> at <b>Confluent AI Day Indonesia 2026</b> for real-time Kafka/Flink stream processing and Gemini AI integration, recognized for delivery excellence across core <b>BRImo</b> banking initiatives, and active participant in <b>Google Cloud AI Builder Cup 2026</b>.
-</p>
-
----
-
-## 📊 GitHub Analytics
+## GitHub activity
 
 <p align="center">
   <picture>
@@ -214,17 +93,3 @@ Software Engineer • Distributed Systems • Full-Stack & AI Solutions
     <img src="./profile/dashboard-light.svg" width="830" alt="GitHub activity: contributions, commits, merged PRs, streak, contributions per month and top languages" />
   </picture>
 </p>
-
----
-
-## 🎯 Current Focus & Philosophy
-
-<div align="center">
-
-```
- Scalability ─── Reliability ─── Maintainability ─── Performance
-```
-
-**Let's connect and build something extraordinary! 🚀**
-
-</div>
