@@ -48,6 +48,7 @@
 
 <h4 align="center">☁️ Cloud & AI</h4>
 <p align="center">
+  <img src="https://skillicons.dev/icons?i=aws" width="48" height="48" alt="AWS" title="AWS" />
   <img src="https://skillicons.dev/icons?i=gcp" width="48" height="48" alt="Google Cloud" title="Google Cloud" />
   <img src="https://skillicons.dev/icons?i=vercel" width="48" height="48" alt="Vercel" title="Vercel" />
   <img src="./profile/icons/gemini.svg" width="48" height="48" alt="Google Gemini" title="Google Gemini" />
