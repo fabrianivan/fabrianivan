@@ -226,8 +226,8 @@ Software Engineer • Distributed Systems • Full-Stack & AI Solutions
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=fabrianivan&show_icons=true&theme=tokyonight" height="185" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=fabrianivan&layout=compact&theme=tokyonight&hide=html,css,less,scss&exclude_repo=miniproject" height="185" />
+  <img src="./profile/stats.svg" height="200" alt="GitHub Stats" />
+  <img src="./profile/top-langs.svg" height="200" alt="Most Used Languages" />
 </p>
 
 <p align="center">
