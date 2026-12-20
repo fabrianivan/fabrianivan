@@ -24,11 +24,51 @@
 
 ## Tech stack
 
+<h4 align="center">💻 Languages</h4>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=go,ts,py,js,nodejs,nextjs,react,express,gcp,kafka,postgres,mysql,redis,prisma,docker,kubernetes,terraform,githubactions,vitest,tailwind&perline=10" alt="Go, TypeScript, Python, JavaScript, Node.js, Next.js, React, Express, Google Cloud, Kafka, PostgreSQL, MySQL, Redis, Prisma, Docker, Kubernetes, Terraform, GitHub Actions, Vitest, Tailwind CSS" />
+  <img src="https://skillicons.dev/icons?i=go" width="48" height="48" alt="Go" title="Go" />
+  <img src="https://skillicons.dev/icons?i=ts" width="48" height="48" alt="TypeScript" title="TypeScript" />
+  <img src="https://skillicons.dev/icons?i=js" width="48" height="48" alt="JavaScript" title="JavaScript" />
+  <img src="https://skillicons.dev/icons?i=py" width="48" height="48" alt="Python" title="Python" />
 </p>
 
-<p align="center"><sub>Also: Apache Flink, Confluent Cloud, Gemini AI, Fastify, SQLite, Playwright</sub></p>
+<h4 align="center">⚙️ Backend, frameworks & cloud</h4>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs" width="48" height="48" alt="Node.js" title="Node.js" />
+  <img src="https://skillicons.dev/icons?i=nextjs" width="48" height="48" alt="Next.js" title="Next.js" />
+  <img src="https://skillicons.dev/icons?i=react" width="48" height="48" alt="React" title="React" />
+  <img src="https://skillicons.dev/icons?i=express" width="48" height="48" alt="Express" title="Express" />
+  <img src="./profile/icons/fastify.svg" width="48" height="48" alt="Fastify" title="Fastify" />
+  <img src="https://skillicons.dev/icons?i=tailwind" width="48" height="48" alt="Tailwind CSS" title="Tailwind CSS" />
+  <img src="https://skillicons.dev/icons?i=gcp" width="48" height="48" alt="Google Cloud" title="Google Cloud" />
+  <img src="./profile/icons/gemini.svg" width="48" height="48" alt="Google Gemini" title="Google Gemini" />
+</p>
+
+<h4 align="center">🌊 Event streaming</h4>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=kafka" width="48" height="48" alt="Apache Kafka" title="Apache Kafka" />
+  <img src="./profile/icons/flink.svg" width="48" height="48" alt="Apache Flink" title="Apache Flink" />
+  <img src="./profile/icons/confluent.svg" width="48" height="48" alt="Confluent Cloud" title="Confluent Cloud" />
+</p>
+
+<h4 align="center">🗄️ Databases & ORM</h4>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=postgres" width="48" height="48" alt="PostgreSQL" title="PostgreSQL" />
+  <img src="https://skillicons.dev/icons?i=mysql" width="48" height="48" alt="MySQL" title="MySQL" />
+  <img src="https://skillicons.dev/icons?i=redis" width="48" height="48" alt="Redis" title="Redis" />
+  <img src="https://skillicons.dev/icons?i=prisma" width="48" height="48" alt="Prisma" title="Prisma" />
+  <img src="https://skillicons.dev/icons?i=sqlite" width="48" height="48" alt="SQLite" title="SQLite" />
+</p>
+
+<h4 align="center">🛠️ DevOps & testing</h4>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=docker" width="48" height="48" alt="Docker" title="Docker" />
+  <img src="https://skillicons.dev/icons?i=kubernetes" width="48" height="48" alt="Kubernetes" title="Kubernetes" />
+  <img src="https://skillicons.dev/icons?i=terraform" width="48" height="48" alt="Terraform" title="Terraform" />
+  <img src="https://skillicons.dev/icons?i=githubactions" width="48" height="48" alt="GitHub Actions" title="GitHub Actions" />
+  <img src="https://skillicons.dev/icons?i=vitest" width="48" height="48" alt="Vitest" title="Vitest" />
+  <img src="./profile/icons/playwright.svg" width="48" height="48" alt="Playwright" title="Playwright" />
+</p>
 
 ## Featured projects
 
