@@ -226,14 +226,11 @@ Software Engineer • Distributed Systems • Full-Stack & AI Solutions
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="./profile/stats.svg" height="200" alt="GitHub Stats" />
-  <img src="./profile/top-langs.svg" height="200" alt="Most Used Languages" />
-</p>
-
-<p align="center">
-  <a href="https://streak-stats.demolab.com/?user=fabrianivan&theme=tokyonight">
-    <img src="https://streak-stats.demolab.com/?user=fabrianivan&theme=tokyonight&border_radius=8" height="190" alt="GitHub Readme Streak Stats" />
-  </a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/dashboard-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile/dashboard-light.svg" />
+    <img src="./profile/dashboard-light.svg" width="830" alt="GitHub activity: contributions, commits, merged PRs, streak, contributions per month and top languages" />
+  </picture>
 </p>
 
 ---
