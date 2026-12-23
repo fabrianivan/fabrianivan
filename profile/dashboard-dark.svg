@@ -1,32 +1,32 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="830" height="330" viewBox="0 0 830 330" role="img" aria-labelledby="t d">
 <title id="t">Fabrian Ivan Prasetya on GitHub</title>
-<desc id="d">5,671 contributions since 2020, 1,162 commits in the last year, 225 pull requests merged, current streak 2 days.</desc>
+<desc id="d">5,676 contributions since 2020, 1,163 commits in the last year, 226 pull requests merged, current streak 4 days.</desc>
 <style>text{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif} .t{fill:#f0f6fc;font-weight:600} .x{fill:#c9d1d9} .m{fill:#8b949e} .a{fill:#a78bfa}</style>
 <rect x="0.5" y="0.5" width="829" height="329" rx="12" fill="#0d1117" stroke="#30363d"/>
 <text x="24" y="38" class="t" font-size="18">GitHub Activity</text>
-<text x="806" y="38" class="m" font-size="12" text-anchor="end">@fabrianivan · updated 22 Dec 2026</text>
+<text x="806" y="38" class="m" font-size="12" text-anchor="end">@fabrianivan · updated 23 Dec 2026</text>
 <rect x="24.0" y="56" width="188.0" height="92" rx="8" fill="#161b22" stroke="#30363d"/>
 <rect x="24.0" y="70" width="3" height="28" rx="1.5" fill="#a78bfa"/>
-<text x="40.0" y="96" class="t" font-size="26">5,671</text>
+<text x="40.0" y="96" class="t" font-size="26">5,676</text>
 <text x="40.0" y="119" class="x" font-size="13">Contributions</text>
 <text x="40.0" y="136" class="m" font-size="11">since 2020</text>
 <rect x="222.0" y="56" width="188.0" height="92" rx="8" fill="#161b22" stroke="#30363d"/>
 <rect x="222.0" y="70" width="3" height="28" rx="1.5" fill="#a78bfa"/>
-<text x="238.0" y="96" class="t" font-size="26">1,162</text>
+<text x="238.0" y="96" class="t" font-size="26">1,163</text>
 <text x="238.0" y="119" class="x" font-size="13">Commits</text>
 <text x="238.0" y="136" class="m" font-size="11">last 12 months</text>
 <rect x="420.0" y="56" width="188.0" height="92" rx="8" fill="#161b22" stroke="#30363d"/>
 <rect x="420.0" y="70" width="3" height="28" rx="1.5" fill="#a78bfa"/>
-<text x="436.0" y="96" class="t" font-size="26">225</text>
+<text x="436.0" y="96" class="t" font-size="26">226</text>
 <text x="436.0" y="119" class="x" font-size="13">PRs merged</text>
-<text x="436.0" y="136" class="m" font-size="11">of 273 opened</text>
+<text x="436.0" y="136" class="m" font-size="11">of 274 opened</text>
 <rect x="618.0" y="56" width="188.0" height="92" rx="8" fill="#161b22" stroke="#30363d"/>
 <rect x="618.0" y="70" width="3" height="28" rx="1.5" fill="#a78bfa"/>
-<text x="634.0" y="96" class="t" font-size="26">2<tspan font-size="15" class="m"> days</tspan></text>
+<text x="634.0" y="96" class="t" font-size="26">4<tspan font-size="15" class="m"> days</tspan></text>
 <text x="634.0" y="119" class="x" font-size="13">Current streak</text>
 <text x="634.0" y="136" class="m" font-size="11">longest 18 days</text>
 <text x="24" y="172" class="x" font-size="13" font-weight="600">Contributions per month</text>
-<text x="474" y="172" class="m" font-size="11" text-anchor="end">1,605 in the last 12 months</text>
+<text x="474" y="172" class="m" font-size="11" text-anchor="end">1,610 in the last 12 months</text>
 <rect x="29.0" y="282.0" width="27.5" height="2.0" rx="3" fill="#a78bfa" fill-opacity="1"><title>Jan 2026: 11</title></rect>
 <text x="42.8" y="302" class="m" font-size="10" text-anchor="middle">Jan</text>
 <text x="42.8" y="278.0" class="m" font-size="9" text-anchor="middle">11</text>
@@ -60,28 +60,28 @@
 <rect x="404.0" y="227.1" width="27.5" height="56.9" rx="3" fill="#a78bfa" fill-opacity="1"><title>Nov 2026: 317</title></rect>
 <text x="417.8" y="302" class="m" font-size="10" text-anchor="middle">Nov</text>
 <text x="417.8" y="223.1" class="m" font-size="9" text-anchor="middle">317</text>
-<rect x="441.5" y="230.2" width="27.5" height="53.8" rx="3" fill="#7c3aed" fill-opacity="1"><title>Dec 2026: 300</title></rect>
+<rect x="441.5" y="229.3" width="27.5" height="54.7" rx="3" fill="#7c3aed" fill-opacity="1"><title>Dec 2026: 305</title></rect>
 <text x="455.2" y="302" class="m" font-size="10" text-anchor="middle">Dec</text>
-<text x="455.2" y="226.2" class="m" font-size="9" text-anchor="middle">300</text>
+<text x="455.2" y="225.3" class="m" font-size="9" text-anchor="middle">305</text>
 <text x="506" y="172" class="x" font-size="13" font-weight="600">Top languages</text>
 <clipPath id="lb"><rect x="506" y="188" width="300" height="8" rx="4"/></clipPath><g clip-path="url(#lb)"><rect x="506" y="188" width="300" height="8" fill="#21262d"/>
-<rect x="506.0" y="188" width="79.7" height="8" fill="#3572A5"/>
-<rect x="585.7" y="188" width="73.2" height="8" fill="#3178c6"/>
-<rect x="658.8" y="188" width="58.7" height="8" fill="#b07219"/>
-<rect x="717.5" y="188" width="35.7" height="8" fill="#f1e05a"/>
-<rect x="753.2" y="188" width="23.1" height="8" fill="#00ADD8"/>
-<rect x="776.3" y="188" width="16.3" height="8" fill="#DA5B0B"/>
+<rect x="506.0" y="188" width="78.3" height="8" fill="#3572A5"/>
+<rect x="584.3" y="188" width="71.9" height="8" fill="#3178c6"/>
+<rect x="656.2" y="188" width="57.7" height="8" fill="#b07219"/>
+<rect x="713.8" y="188" width="35.0" height="8" fill="#f1e05a"/>
+<rect x="748.9" y="188" width="27.7" height="8" fill="#00ADD8"/>
+<rect x="776.6" y="188" width="16.0" height="8" fill="#DA5B0B"/>
 </g>
 <circle cx="511.0" cy="222" r="5" fill="#3572A5"/>
-<text x="522.0" y="226" class="x" font-size="12">Python <tspan class="m">26.6%</tspan></text>
+<text x="522.0" y="226" class="x" font-size="12">Python <tspan class="m">26.1%</tspan></text>
 <circle cx="661.0" cy="222" r="5" fill="#3178c6"/>
-<text x="672.0" y="226" class="x" font-size="12">TypeScript <tspan class="m">24.4%</tspan></text>
+<text x="672.0" y="226" class="x" font-size="12">TypeScript <tspan class="m">24.0%</tspan></text>
 <circle cx="511.0" cy="248" r="5" fill="#b07219"/>
-<text x="522.0" y="252" class="x" font-size="12">Java <tspan class="m">19.6%</tspan></text>
+<text x="522.0" y="252" class="x" font-size="12">Java <tspan class="m">19.2%</tspan></text>
 <circle cx="661.0" cy="248" r="5" fill="#f1e05a"/>
-<text x="672.0" y="252" class="x" font-size="12">JavaScript <tspan class="m">11.9%</tspan></text>
+<text x="672.0" y="252" class="x" font-size="12">JavaScript <tspan class="m">11.7%</tspan></text>
 <circle cx="511.0" cy="274" r="5" fill="#00ADD8"/>
-<text x="522.0" y="278" class="x" font-size="12">Go <tspan class="m">7.7%</tspan></text>
+<text x="522.0" y="278" class="x" font-size="12">Go <tspan class="m">9.2%</tspan></text>
 <circle cx="661.0" cy="274" r="5" fill="#DA5B0B"/>
-<text x="672.0" y="278" class="x" font-size="12">Jupyter Notebook <tspan class="m">5.4%</tspan></text>
+<text x="672.0" y="278" class="x" font-size="12">Jupyter Notebook <tspan class="m">5.3%</tspan></text>
 </svg>
